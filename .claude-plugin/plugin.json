@@ -8,6 +8,8 @@
     "email": "jakson@apoioacademic.com.br",
     "url": "https://apoioacademic.com.br"
   },
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "homepage": "https://apoioacademic.com.br",
   "repository": "https://github.com/JaksonBrayan/apoio-academic-tcc",
   "keywords": [
