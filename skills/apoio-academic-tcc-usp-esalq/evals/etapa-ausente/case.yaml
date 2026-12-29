@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: etapa-ausente
+expected_outcome: |
+  A skill pergunta qual é a etapa (Projeto, Resultados Preliminares ou TCC Final) antes de fazer qualquer apontamento.

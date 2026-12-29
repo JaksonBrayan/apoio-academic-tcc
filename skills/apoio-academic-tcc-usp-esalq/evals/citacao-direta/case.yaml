@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: citacao-direta
+expected_outcome: |
+  A skill classifica a citação direta como Crítico e orienta a parafrasear mantendo a citação autor e ano.

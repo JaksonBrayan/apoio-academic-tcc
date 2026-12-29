@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: projeto-com-resultados
+expected_outcome: |
+  A skill diz que nesta etapa o texto descreve o que será realizado, com verbos no futuro, e que o esperado vai para Resultados Esperados.

@@ -1,0 +1,27 @@
+{
+  "name": "apoio-academic-tcc",
+  "displayName": "Apoio Academic | TCC Pecege",
+  "version": "1.1.0",
+  "description": "Revisa e corrige TCC e Business Case dos MBA USP/ESALQ, USP PRO e USP FMVZ, segundo as normas Pecege. Atende todas as etapas, do Projeto de Pesquisa aos Resultados Preliminares, à entrega do TCC, à defesa e à Versão Revisada. Confere formatação, limite de páginas, estrutura das seções, resumo, citações autor-ano, referências, figuras e tabelas, anonimato e similaridade. Aponta o que a banca e o orientador devolvem e entrega o texto corrigido com comentários no Word.",
+  "author": {
+    "name": "Apoio Academic",
+    "email": "jakson@apoioacademic.com.br",
+    "url": "https://apoioacademic.com.br"
+  },
+  "homepage": "https://apoioacademic.com.br",
+  "keywords": [
+    "tcc",
+    "pecege",
+    "usp-esalq",
+    "mba",
+    "normas",
+    "abnt",
+    "revisao",
+    "business-case"
+  ],
+  "metadata": {
+    "edicao-manual": "251/252, 2º semestre de 2025",
+    "total-regras": "164",
+    "contato": "WhatsApp (65) 99281-2138"
+  }
+}

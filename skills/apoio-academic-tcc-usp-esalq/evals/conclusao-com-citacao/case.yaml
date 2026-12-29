@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: conclusao-com-citacao
+expected_outcome: |
+  A skill aponta a citação na Conclusão como Crítico e propõe reescrever sem a citação.

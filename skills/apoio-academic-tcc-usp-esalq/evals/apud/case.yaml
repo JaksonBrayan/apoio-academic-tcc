@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: apud
+expected_outcome: |
+  A skill aponta o uso de apud como Crítico e orienta citar a obra efetivamente consultada.

@@ -1,0 +1,18 @@
+{
+  "name": "apoio-academic",
+  "owner": {
+    "name": "Apoio Academic",
+    "email": "jakson@apoioacademic.com.br",
+    "url": "https://apoioacademic.com.br"
+  },
+  "description": "Ferramentas da Apoio Academic para alunos de MBA e especialização do Pecege.",
+  "plugins": [
+    {
+      "name": "apoio-academic-tcc",
+      "source": "./",
+      "category": "education",
+      "tags": ["tcc", "pecege", "usp-esalq", "normas"],
+      "description": "Revisa e corrige TCC e Business Case dos MBA USP/ESALQ, USP PRO e USP FMVZ, segundo as normas Pecege, em todas as etapas, do Projeto de Pesquisa à Versão Revisada."
+    }
+  ]
+}
