@@ -19,11 +19,9 @@ Quem preferir instalar pela página de plugins do Claude.ai pode usar Add e Add 
 ## Para quem usa o Claude Code
 
 ```
-/plugin marketplace add SEU-USUARIO/apoio-academic-tcc
+/plugin marketplace add JaksonBrayan/apoio-academic-tcc
 /plugin install apoio-academic-tcc@apoio-academic
 ```
-
-Troque `SEU-USUARIO` pelo dono do repositório no GitHub.
 
 ## O que tem aqui
 
